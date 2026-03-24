@@ -1,0 +1,10 @@
+method,rho,tau,r2,n_valid,k_mean,k_std,k_min,k_max,k_median,n_splits_total,n_splits_used,n_splits_skipped,n_test_agents_total,n_test_agents_used,n_test_agents_skipped,benchmark,protocol,rho_std,tau_std,r2_std,n_seeds,seed,pct_ge_mr,n_seeds_ge_mr,n_seeds_total
+MR,0.8958061287237633,0.7510555951740547,0.7985945452841114,28.0,16.0,1.0,15,17,16.0,2,2,0,28,28,0,swebench_verified_mini,loso_v2,,,,,,,,
+Greedy-k,0.7700059878015965,0.5894061700191162,0.6607696485591312,28.0,16.0,1.0,15,17,16.0,2,2,0,28,28,0,swebench_verified_mini,loso_v2,,,,,,,,
+Easiest-k,0.8904101610902014,0.7609159661760686,0.8069381025947466,28.0,16.0,1.0,15,17,16.0,2,2,0,28,28,0,swebench_verified_mini,loso_v2,,,,,,,,
+Hardest-k,0.12207536240705574,0.10418474021610223,-1.8725195850095266,28.0,16.0,1.0,15,17,16.0,2,2,0,28,28,0,swebench_verified_mini,loso_v2,,,,,,,,
+Stratified-k,0.875070144506488,0.7296272225852766,0.8174402282871949,28.0,16.0,1.0,15,17,16.0,2,2,0,28,28,0,swebench_verified_mini,loso_v2,,,,,,,,
+Random-k (mean±std),0.8685892372766558,0.7238567533999485,0.7410148152020183,,16.0,1.0,15,17,16.0,2,2,0,28,28,0,swebench_verified_mini,loso_v2,0.04250227749343192,0.054837039353877445,0.09954509546819978,100.0,,,,
+Random-k (best),0.9542869458657773,0.8470778719827906,0.8338160690367864,,16.0,1.0,15,17,16.0,2,2,0,28,28,0,swebench_verified_mini,loso_v2,,,,,21.0,,,
+Random-k (worst),0.6951776194921474,0.5419184691171021,0.36835999942346165,,16.0,1.0,15,17,16.0,2,2,0,28,28,0,swebench_verified_mini,loso_v2,,,,,79.0,,,
+Random-k (% >= MR),,,,,16.0,1.0,15,17,16.0,2,2,0,28,28,0,swebench_verified_mini,loso_v2,,,,,,24.0,24.0,100.0

@@ -1,0 +1,2 @@
+Protocol,MR,MR_std,Greedy-k,Greedy-k_std,Random-k,Random-k_std,Hardest-k,Hardest-k_std,Easiest-k,Easiest-k_std,Stratified-k,Stratified-k_std
+LOAO,0.931,±0.050,0.893,±0.114,0.830,±0.222,0.645,±0.331,0.920,±0.052,0.925,±0.039

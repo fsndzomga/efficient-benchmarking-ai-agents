@@ -1,0 +1,6 @@
+method,rho,tau,r2,n_test_agents,k_mean,k_std,k_min,k_max,k_median,n_windows_total,n_windows_used,n_windows_skipped,windows_skipped_too_few_train,windows_skipped_too_few_test,windows_skipped_empty_mr,n_test_agents_total,n_test_agents_used,n_test_agents_skipped,n_agents,n_tasks,benchmark
+MR,,,-0.2500000000000002,5,1.6666666666666667,0.4714045207910317,1,2,2.0,6,3,3,1,0,2,14,5,9,14,33,assistantbench
+Greedy-k,,,-0.2500000000000002,5,1.6666666666666667,0.4714045207910317,1,2,2.0,6,3,3,1,0,2,14,5,9,14,33,assistantbench
+Easiest-k,,,-0.2500000000000002,5,1.6666666666666667,0.4714045207910317,1,2,2.0,6,3,3,1,0,2,14,5,9,14,33,assistantbench
+Hardest-k,,,-0.2500000000000002,5,1.6666666666666667,0.4714045207910317,1,2,2.0,6,3,3,1,0,2,14,5,9,14,33,assistantbench
+Stratified-k,,,-0.2500000000000002,5,1.6666666666666667,0.4714045207910317,1,2,2.0,6,3,3,1,0,2,14,5,9,14,33,assistantbench
