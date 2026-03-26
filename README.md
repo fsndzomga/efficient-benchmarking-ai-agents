@@ -32,6 +32,19 @@ Evaluating AI agents on comprehensive benchmarks is expensive because each evalu
 
 ## Citation
 
+If you use this code or data, please cite:
+
+```bibtex
+@misc{ndzomga2026efficientbenchmarkingaiagents,
+      title={Efficient Benchmarking of AI Agents}, 
+      author={Franck Ndzomga},
+      year={2026},
+      eprint={2603.23749},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2603.23749}, 
+}
+```
 
 ## License
 
